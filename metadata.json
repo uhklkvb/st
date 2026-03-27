@@ -1,0 +1,5 @@
+{
+  "name": "Vogue Vault",
+  "description": "A premium clothing store with an admin dashboard for product management, powered by SQLite.",
+  "requestFramePermissions": []
+}
